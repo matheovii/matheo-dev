@@ -3,7 +3,6 @@
 :root {
   font-family: Inter, sans-serif;
   color: #f5f5f5;
-  background: #101010;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -23,9 +22,20 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  
+  /* Tło ze zdjęciem */
+  background-color: #101010; /* Kolor zapasowy, zanim załaduje się zdjęcie */
+  background-image: url('/images/background.jpg');
+  background-size: cover;          /* Dopasowuje zdjęcie do całego ekranu bez rozciągania */
+  background-position: center;     /* Centruje zdjęcie */
+  background-repeat: no-repeat;    /* Zapobiega powielaniu obrazka */
+  background-attachment: fixed;    /* Tło stoi w miejscu podczas przewijania strony */
 }
 
-button,
-a {
-  font: inherit;
+/* Opakowanie w @layer base naprawi też problem z powiększaniem czcionki na <a> */
+@layer base {
+  button,
+  a {
+    font: inherit;
+  }
 }

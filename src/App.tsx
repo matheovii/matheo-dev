@@ -8,11 +8,12 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Contact from "./pages/Contact";
+import "./styles/globals.css";
 
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-neutral-950 text-white">
+      <div className="min-h-screen text-white">
         <Navbar />
 
         <main>

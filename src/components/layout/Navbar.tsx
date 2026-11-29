@@ -7,11 +7,11 @@ const links = [
   ["Projects", "/projects"],
   ["Experience", "/experience"],
   ["Contact", "/contact"],
-] as const;
+] as const; 
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-neutral-950/75 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 relative w-full bg-neutral-950/75 backdrop-blur-xl">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-6 lg:px-10">
 
         {/* Logo */}
@@ -67,8 +67,9 @@ export default function Navbar() {
             <MessageCircle size={19} strokeWidth={1.7} />
           </a>
         </div>
-
+        <div className="absolute bottom-0 left-0 h-px w-full bg-red-500/50" />
       </div>
+
     </header>
   );
 }
