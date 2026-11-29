@@ -1,0 +1,74 @@
+import { NavLink } from "react-router-dom";
+import { MessageCircle } from "lucide-react";
+
+const links = [
+  ["Home", "/"],
+  ["About", "/about"],
+  ["Projects", "/projects"],
+  ["Experience", "/experience"],
+  ["Contact", "/contact"],
+] as const;
+
+export default function Navbar() {
+  return (
+    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-neutral-950/75 backdrop-blur-xl">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-6 lg:px-10">
+
+        {/* Logo */}
+        <NavLink
+          to="/"
+          className="shrink-0 text-4xl! font-bold tracking-tighter text-white -skew-x-15"
+          aria-label="Mateusz Nawrowski - Home"
+        >
+          M<span className="text-red-500">N</span>
+        </NavLink>
+
+        {/* Navigation */}
+        <nav className="flex flex-1 items-center justify-center gap-6 sm:gap-8 lg:gap-10">
+          {links.map(([label, path]) => (
+            <NavLink
+              key={path}
+              to={path}
+              end={path === "/"}
+              className={({ isActive }) =>
+                `relative shrink-0 py-2 text-sm font-medium transition-colors duration-300
+                after:absolute after:bottom-0 after:left-0 after:h-[2px]
+                after:bg-red-500 after:transition-all after:duration-300
+                ${
+                  isActive
+                    ? "text-white after:w-full"
+                    : "text-neutral-500 after:w-0 hover:text-white hover:after:w-full"
+                }`
+              }
+            >
+              {label}
+            </NavLink>
+          ))}
+        </nav>
+
+        {/* Social links */}
+        <div className="flex shrink-0 items-center gap-5">
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+            className="text-neutral-500 transition-colors duration-300 hover:text-white"
+          >
+          </a>
+
+          <a
+            href="https://discord.com/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Discord"
+            className="text-neutral-500 transition-colors duration-300 hover:text-white"
+          >
+            <MessageCircle size={19} strokeWidth={1.7} />
+          </a>
+        </div>
+
+      </div>
+    </header>
+  );
+}
