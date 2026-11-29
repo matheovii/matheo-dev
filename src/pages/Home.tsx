@@ -4,12 +4,15 @@ import { AnimatePresence, motion } from "motion/react";
 import {
   ArrowDown,
   ArrowUpRight,
-  MapPin,
-  Code2,
-  Plane,
-  CarFront,
-  Cpu,
 } from "lucide-react";
+import {
+  SiReact,
+  SiTailwindcss,
+  SiTypescript,
+  SiJavascript,
+  SiPython,
+  SiRust,
+} from "react-icons/si";
 import { Link } from "react-router-dom";
 
 const titles = [
@@ -26,32 +29,32 @@ const technologies = [
   {
     number: "01",
     label: "Python",
-    icon: Cpu,
+    icon: SiPython,
   },
   {
     number: "02",
     label: "JavaScript",
-    icon: Plane,
+    icon: SiJavascript,
   },
   {
     number: "03",
     label: "TypeScript",
-    icon: CarFront,
+    icon: SiTypescript,
   },
   {
     number: "04",
     label: "React",
-    icon: Code2,
+    icon: SiReact,
   },
   {
     number: "05",
     label: "Tailwind CSS",
-    icon: Code2,
+    icon: SiTailwindcss,
   },
   {
     number: "06",
     label: "Rust",
-    icon: Code2,
+    icon: SiRust,
   },
 ];
 
@@ -86,8 +89,8 @@ export default function Home() {
               className="mb-10 flex items-center gap-3"
             >
               <span className="h-px w-8 bg-red-500" />
-              <span className="text-xs font-medium uppercase tracking-[0.25em] text-neutral-500">
-                Personal portfolio
+              <span className="text-xs font-medium uppercase tracking-[0.25em] text-neutral-400">
+                My portfolio
               </span>
             </motion.div>
 
@@ -96,7 +99,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
             >
-              <p className="mb-3 text-sm font-medium tracking-wide text-neutral-500">
+              <p className="mb-3 text-sm font-medium tracking-wide text-neutral-400">
                 HELLO, I'M
               </p>
 
@@ -117,7 +120,7 @@ export default function Home() {
               <span className="h-6 w-[2px] shrink-0 bg-red-500" />
 
               <span className="text-lg font-medium text-neutral-400 sm:text-xl">
-                <span className="text-neutral-600">I'm a </span>
+                <span className="text-neutral-300">I'm a </span>
 
                 <span className="relative inline-grid">
                   <AnimatePresence mode="wait">
@@ -141,12 +144,10 @@ export default function Home() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.35 }}
-              className="mt-7 max-w-xl text-sm leading-8 text-neutral-500 sm:text-base"
+              className="mt-7 max-w-xl text-sm leading-8 text-neutral-400 sm:text-base"
             >
-              I enjoy exploring technology, building software projects
-              and working with technical systems. Outside of that,
-              you'll probably find me around aircraft, cars or anything
-              with an engine.
+              Curious by nature, I'm always eager to explore new things, understand how they work and learn through hands-on experience.
+              Currently working with technical systems while developing my skills in software, I'm equally drawn to aviation, automotive, photography and travelling. 
             </motion.p>
 
             {/* Buttons */}
@@ -158,7 +159,7 @@ export default function Home() {
             >
               <Link
                 to="/projects"
-                className="group flex items-center gap-3 bg-red-500 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-red-600"
+                className="group flex items-center gap-3 bg-red-500 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-red-900"
               >
                 Explore my work
                 <ArrowUpRight
@@ -184,14 +185,14 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="relative"
           >
-            <div className="border border-white/[0.08] bg-white/[0.015] p-6 sm:p-8">
+            <div className="border border-white/[0.08] bg-white/[0.015] p-6 sm:p-8 backdrop-blur-lg">
 
               <div className="mb-8 flex items-center justify-between">
-                <span className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-500">
-                  WHAT I WORK WITH
+                <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-neutral-300">
+                  My Stack
                 </span>
-                <span className="text-xs text-neutral-700">
-                  01 — 04
+                <span className="text-xs text-neutral-400">
+                  01 — 06
                 </span>
               </div>
 
@@ -210,7 +211,7 @@ export default function Home() {
                       }}
                       className="group flex items-center gap-5 border-t border-white/[0.07] py-6"
                     >
-                      <span className="text-xs tabular-nums text-neutral-700">
+                      <span className="text-xs tabular-nums text-neutral-400">
                         {interest.number}
                       </span>
 
@@ -222,9 +223,9 @@ export default function Home() {
                         </div>
 
                         <Icon
-                          size={20}
-                          strokeWidth={1.4}
-                          className="shrink-0 text-neutral-600 transition-colors group-hover:text-red-400"
+                          size={35}
+                          strokeWidth={0.2}
+                          className="shrink-0 text-neutral-100 transition-colors group-hover:text-red-500"
                         />
                       </div>
                     </motion.div>
@@ -232,9 +233,9 @@ export default function Home() {
                 })}
               </div>
 
-              <div className="mt-3 flex items-center gap-2 text-xs text-neutral-600">
+              <div className="mt-3 flex items-center gap-2 text-xs text-neutral-400">
                 <span className="h-1.5 w-1.5 rounded-full bg-red-500/70" />
-                Always learning something new
+                ... and always learning something new :)
               </div>
 
             </div>
@@ -252,10 +253,6 @@ export default function Home() {
           transition={{ duration: 0.8, delay: 0.8 }}
           className="mt-24 flex flex-col justify-between gap-5 border-t border-white/[0.07] pt-6 sm:flex-row sm:items-center"
         >
-          <div className="flex items-center gap-2 text-xs text-neutral-600">
-            <MapPin size={14} />
-            Poznań, Poland
-          </div>
 
           <a
             href="#explore"

@@ -53,8 +53,7 @@ export default function Footer() {
             </a>
 
             <p className="mt-5 text-sm leading-7 text-neutral-500">
-              I'm Mateusz — a technology enthusiast with an interest
-              in development, aviation and everything in between.
+              It's just me and my obsessions
             </p>
           </div>
 
@@ -113,9 +112,6 @@ export default function Footer() {
           </p>
 
           <div className="flex items-center gap-6">
-            <span className="text-xs text-neutral-600">
-              Designed & built with React
-            </span>
 
             <button
               onClick={() =>
