@@ -1,5 +1,9 @@
 import { NavLink } from "react-router-dom";
-import { MessageCircle } from "lucide-react";
+import {
+  FaGithub,
+  FaInstagram,
+  FaYoutube,
+} from "react-icons/fa6";
 
 const links = [
   ["Home", "/"],
@@ -48,22 +52,33 @@ export default function Navbar() {
         {/* Social links */}
         <div className="flex shrink-0 items-center gap-5">
           <a
-            href="https://github.com/"
+            href="https://github.com/matheovii/"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
             className="text-neutral-500 transition-colors duration-300 hover:text-white"
           >
+            <FaGithub size={18} />
           </a>
 
           <a
-            href="https://discord.com/"
+            href="https://www.instagram.com/mateusz.nawrowski/"
             target="_blank"
             rel="noreferrer"
-            aria-label="Discord"
+            aria-label="Instagram"
             className="text-neutral-500 transition-colors duration-300 hover:text-white"
           >
-            <MessageCircle size={19} strokeWidth={1.7} />
+            <FaInstagram size={18} />
+          </a>
+
+          <a
+            href="https://www.youtube.com/@matheovii"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="YouTube"
+            className="text-neutral-500 transition-colors duration-300 hover:text-white"
+          >
+            <FaYoutube size={18} />
           </a>
         </div>
         <div className="absolute bottom-0 left-0 h-px w-full bg-red-500/50" />

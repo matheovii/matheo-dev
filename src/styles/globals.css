@@ -39,3 +39,23 @@ body {
     font: inherit;
   }
 }
+
+.travel-map .leaflet-popup-content-wrapper {
+  background: #171717;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.travel-map .leaflet-popup-tip {
+  background: #171717;
+}
+
+.travel-map .leaflet-control-attribution {
+  background: rgba(10, 10, 10, 0.8) !important;
+  color: #a3a3a3;
+}
+
+.travel-map .leaflet-control-attribution a {
+  color: #f87171;
+}

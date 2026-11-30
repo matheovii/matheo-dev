@@ -5,6 +5,7 @@ import {
   ArrowDown,
   ArrowUpRight,
 } from "lucide-react";
+
 import {
   SiReact,
   SiTailwindcss,
@@ -13,16 +14,20 @@ import {
   SiPython,
   SiRust,
 } from "react-icons/si";
+
 import { Link } from "react-router-dom";
+
+import TravelMap from "../components/ui/TravelMap";
+
 
 const titles = [
   "Developer",
-  "Aviation Enthusiast",
-  "Automotive Enthusiast",
-  "Systems Installer",
-  "Motorsport Enthusiast",
-  "Electronics Enthusiast",
-  "Problem Solver",
+  "Lorem ipsum",
+  "dolor sit",
+  "amet consectetur",
+  "adipiscing elit",
+  "quisque faucibust",
+  "ex sapien",
 ];
 
 const technologies = [
@@ -146,8 +151,9 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.35 }}
               className="mt-7 max-w-xl text-sm leading-8 text-neutral-400 sm:text-base"
             >
-              Curious by nature, I'm always eager to explore new things, understand how they work and learn through hands-on experience.
-              Currently working with technical systems while developing my skills in software, I'm equally drawn to aviation, automotive, photography and travelling. 
+              Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+              Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.
+              Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
             </motion.p>
 
             {/* Buttons */}
@@ -271,8 +277,13 @@ export default function Home() {
             />
           </a>
         </motion.div>
-
       </section>
+      <section className="mx-auto max-w-7xl px-6 py-24 lg:px-10"> 
+        <div className="mt-32">
+          <TravelMap />
+        </div>
+      </section>
+
     </main>
   );
 }
